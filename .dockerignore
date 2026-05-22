@@ -1,0 +1,26 @@
+# Source tree only — keep the build context lean.
+node_modules
+.svelte-kit
+build
+data
+
+# Runtime / local-only files
+.env
+.env.*
+!.env.example
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Tooling
+.git
+.claude
+.vscode
+.DS_Store
+Thumbs.db
+
+# Non-code material
+README.md
+voice-messages
+.ideas
