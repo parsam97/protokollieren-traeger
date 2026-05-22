@@ -4,4 +4,4 @@ Demo at <https://protokoll.electric-relaxation.com> — MVP for German Jugendhil
 
 Local dev: `pnpm install && pnpm dev`.
 
-AI draft-report system prompt: [`src/lib/server/draft-report.ts`](src/lib/server/draft-report.ts) — what gpt-4o is told when generating a draft Verlaufsbericht.
+AI draft-report system prompt: [`src/lib/server/draft-report.md`](src/lib/server/draft-report.md) — what gpt-4o is told when generating a draft Verlaufsbericht.
